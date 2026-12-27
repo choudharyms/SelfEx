@@ -1,0 +1,68 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+SelfEx ("Software")
+
+Copyright (c) 2026–2027 Madhusudan Singh & Akshit Jain (Team SelfEx).
+All Rights Reserved.
+
+1. OWNERSHIP & PROPRIETARY RIGHTS
+This repository, including all source code, algorithms, architecture, user
+interface designs, visual assets, icons, documentation, and compiled binaries
+(collectively, the "Software"), is the exclusive intellectual property of
+Madhusudan Singh and Akshit Jain ("Authors").
+
+2. STRICTLY PROHIBITED USES (NO COMMERCIAL USE OR REDISTRIBUTION)
+Except as expressly permitted in Section 3 below, you may NOT, directly or
+indirectly, without prior express written permission from the Authors:
+  (a) Use, run, deploy, or exploit the Software, in whole or in part, for any
+      commercial purpose, revenue-generating activity, SaaS/hosted offering,
+      client work, or internal business operations;
+  (b) Copy, reproduce, modify, adapt, translate, merge, or create derivative
+      works from the Software;
+  (c) Distribute, publish, sublicense, sell, rent, lease, transfer, or make
+      the Software or any compiled build available to third parties;
+  (d) Rebrand, clone, scrape, or republish the SelfEx name, logo, UI/UX flows,
+      or chunk-based cloud ingestion architecture as a competing product;
+  (e) Remove, alter, or obscure any copyright, trademark, or proprietary notice.
+
+3. PERMITTED NON-COMMERCIAL EVALUATION
+Viewing and inspecting the public source code in this repository is permitted
+SOLELY for:
+  (a) Personal educational review; and
+  (b) Official evaluation by competition judges, academic reviewers, incubators,
+      or prospective investors (such as CATALYST at E-Summit '27, MNIT Jaipur).
+
+No license—express, implied, or by estoppel—is granted to compile, fork for
+deployment, redistribute, or use any portion of this Software in any product
+or service without a separate signed commercial or contributor agreement from
+the Authors.
+
+4. TRADEMARKS
+"SelfEx", the SelfEx cloud-shutter logo, and the tagline "Capture once. Live
+in the cloud. Remember forever." are proprietary marks of the Authors. Nothing
+in this License grants any right to use these marks.
+
+5. THIRD-PARTY OPEN-SOURCE COMPONENTS
+This Software depends on third-party open-source packages (listed in
+pubspec.yaml and NOTICE), each governed by its own respective license. Nothing
+in this License restricts rights you may have under those third-party licenses
+solely with respect to those standalone third-party packages.
+
+6. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT,
+DATA INTEGRITY, OR UNINTERRUPTED AVAILABILITY. YOU ASSUME ALL RISK AS TO THE
+QUALITY, PERFORMANCE, AND DATA RETENTION OF THE SOFTWARE.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES (INCLUDING, WITHOUT LIMITATION,
+LOSS OF MEDIA, DATA CORRUPTION, DEVICE FAILURE, CLOUD OUTAGES, LOSS OF PROFITS,
+OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER
+IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE),
+ARISING IN ANY WAY OUT OF THE USE OF OR INABILITY TO USE THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+For licensing inquiries or written commercial permissions, contact the Authors
+via the official GitHub repository (choudharyms/SelfEx).

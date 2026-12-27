@@ -1,0 +1,28 @@
+THIRD-PARTY OPEN-SOURCE SOFTWARE NOTICES (SelfEx)
+=====================================================
+
+SelfEx is proprietary software (see LICENSE). It utilizes the following
+third-party open-source packages via Dart/Flutter pubspec.yaml and Android/iOS
+platform SDKs. Each package remains subject to its respective open-source
+license, and full runtime license texts are accessible inside the mobile app
+under Settings -> About & Legal -> Open-Source Licenses.
+
+Key Dependencies & Ecosystem Licenses:
+- Flutter SDK & Engine (BSD-3-Clause)
+- Dart SDK (BSD-3-Clause)
+- camera / camera_android_camerax / camera_avfoundation (BSD-3-Clause)
+- flutter_riverpod / riverpod_annotation (MIT)
+- supabase_flutter / gotrue / postgrest / storage_client / realtime_client (MIT)
+- google_sign_in (BSD-3-Clause)
+- hive / hive_flutter (Apache-2.0)
+- go_router (BSD-3-Clause)
+- connectivity_plus / share_plus / geolocator / geocoding / permission_handler (BSD-3-Clause / MIT)
+- video_player / chewie / video_thumbnail / image_picker / cached_network_image (BSD-3-Clause / MIT)
+- flutter_animate / shimmer / lottie / google_fonts / intl / uuid / equatable (MIT / BSD-3-Clause / Apache-2.0)
+- flutter_secure_storage / native_device_orientation (BSD-3-Clause / MIT)
+- Android Jetpack CameraX (Apache-2.0)
+
+Copyleft Verification Note:
+No GPL or AGPL source code or FFmpeg binary libraries are bundled in this
+repository (`ffmpeg-kit` is excluded from pubspec.yaml and from the compiled
+Android MVP build).
